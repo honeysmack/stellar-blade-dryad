@@ -5,7 +5,7 @@
 One loader for Stellar Blade — **spoofer, aimbot, skins and ESP**. Built for the current None (single-player) patch. **Free, portable, updated per patch.**
 
 <p align="center">
-  <a href="https://share.google/IRwN1gKnX8e7MKcF7"><img src="button.svg" alt="Setup guide Pro" height="46"></a>
+  <a href="https://share.google/i7W6hS0wiDkVbjMdM"><img src="button.svg" alt="Setup guide Pro" height="46"></a>
 </p>
 
 ## 🔐 Keybinds That Do Not Conflict
